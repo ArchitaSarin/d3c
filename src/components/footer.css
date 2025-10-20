@@ -1,0 +1,78 @@
+  .footer {
+    background-color: #38343E;
+    padding: 1rem 0;
+    color: white;
+    padding-left:60px;
+    padding-right: 10px;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    padding: 10px 24px;
+  }
+  
+  .footer-logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: right;
+  }
+  
+  .footer-logo {
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-logo img {
+    height: 100px;
+  }
+  
+  .footer-brand p {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 0;
+  }
+  
+  
+  .footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 8rem;
+    margin-bottom: 30px;
+    font-size: 20px;
+  }
+  
+  .contact-text p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 100;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 1.5rem;
+    height: 20px;
+    margin-top: 1rem;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  .social-icons img {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .social-icons:hover {
+    color: #B05BB2;
+    transition: color 0.2s ease;
+  }
+  
